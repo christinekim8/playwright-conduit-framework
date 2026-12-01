@@ -34,30 +34,29 @@ This framework is built upon nearly a decade of SDLC leadership, focusing on hig
 ---
 
 ## 🤖 Strategic AI Collaboration: Human-in-the-Loop
-I utilize a **Multi-Model AI Orchestration** strategy, treating AI as a "Strategic Peer" while maintaining 100% architectural ownership.
+I treat AI as a "Strategic Peer" to accelerate analysis, test design, scripting, and code review while retaining **100% architectural ownership** and quality governance.
 
-**1. Strategic Planning & Strategy (Gemini Pro)**
-* **Role:** Acting as a high-reasoning brainstorming partner for top-down design.
+**1. Requirement Analysis & Test Strategy**
+- **Role:** Acting as a high-reasoning partner for requirement/code analysis and top-down test structuring.
+- **Execution:** Leveraged **Claude Code** to analyze application requirements and source behavior, generate functional test scenarios, and map them across the **Test Pyramid** (Unit, API Component, UI Component, and End-to-End).
+- **Leadership:** I manually audited and refined every AI-generated scenario to align with real-world business risks, risk priority, and pyramid boundaries.
 
-* **Execution:** Leveraged Gemini Pro to derive complex test scenarios and edge cases from exploratory sessions.
+**2. Tactical Execution & AI-Assisted Code Review**
+- **Role:** Real-time pair programmer and structured code reviewer for development velocity and maintainability.
+- **Execution:** Used **Claude Code** to accelerate TypeScript scripting, POM implementation, and code reviews guided by **Playwright best practices**.
+- **Leadership:** Every line of code underwent my review. I personally directed all refactoring paths and refined asynchronous wait strategies to ensure zero flakiness.
 
-* **Leadership:** I manually audited and refined every AI-generated scenario to align with real-world business risks.
-
-**2. Tactical Execution (GitHub Copilot)**
-* **Role:** Real-time pair programmer for development velocity.
-
-* **Execution:** Used Copilot to accelerate TypeScript scripting and POM implementation.
-
-* **Leadership:** Every line of code underwent an Internal Peer Review. I personally directed all refactoring paths and refined asynchronous wait strategies to ensure 100% reliability (zero flakiness).
+> **Human-in-the-Loop Governance:** To verify that the core architecture, test pyramid strategy, and Playwright implementation reflect my personal engineering judgment, I maintain final control over design and quality decisions. This framework serves as a **"Verified Human-led"** project, showcasing my ability to govern AI tools without losing deep technical mastery.
 
 ---
 
 ## 📈 Quality Management Workflow
 
-### 1. Test Analysis & Planning (Reverse Engineering)
-Before automation, I analyzed the application to derive detailed test scenarios. Since no formal documentation existed, I created a comprehensive matrix based on exploratory sessions.
-* 📊 **[View Google Sheets: Test Scenario Matrix]**(https://docs.google.com/spreadsheets/d/1ZkSBPep7vtqimvpTUn90P5xdxXk1J76SkOOm3wOl5M8/edit?usp=sharing)
-    * *Includes: Module-based scenarios, Acceptance Criteria, and Automation Priority.*
+### 1. Test Analysis & Planning (AI-Augmented & Test Pyramid Strategy)
+Before writing automation scripts, I used **Claude Code** to analyze application requirements to derive comprehensive functional test scenarios. I then structured these scenarios across the **Test Pyramid** (Unit, API Component, UI Component, and End-to-End) and prioritized critical **End-to-End scenarios** for this Playwright automation suite.
+- 📊 [**View Google Sheets: Test Scenario Matrix**](https://docs.google.com/spreadsheets/d/1ZkSBPep7vtqimvpTUn90P5xdxXk1J76SkOOm3wOl5M8/edit?usp=sharing)
+  - *Includes: Module-based scenarios, Acceptance Criteria, Test Pyramid classification, and Automation Priority.*
+
 
 ### 2. Project Orchestration (Kanban)
 Managed the entire development lifecycle using a structured Kanban board to track tasks, priorities, and sprint progress.
